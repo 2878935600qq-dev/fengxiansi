@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食文化 - 奉仙寺村</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: white;
+            text-decoration: none;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 25px;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .food-image {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5em;
+        }
+
+        .food-info {
+            padding: 25px;
+        }
+
+        .food-info h3 {
+            color: #d63384;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        .food-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-right: 8px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .section-title h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍜 奉仙寺村美食文化 🍜</h1>
+            <p>品味中原味道，感受乡村美食</p>
+            <a href="index.html" class="back-link">← 返回首页</a>
+        </header>
+
+        <div class="section-title">
+            <h2>🌟 特色美食</h2>
+            <p>奉仙寺村的美食融合了豫东地区的传统风味，既有河南特色小吃，又有农家家常菜，每一道菜都蕴含着浓厚的乡土气息。</p>
+        </div>
+
+        <div class="grid">
+            <div class="food-card">
+                <div class="food-image">🥣</div>
+                <div class="food-info">
+                    <h3>胡辣汤</h3>
+                    <div>
+                        <span class="food-tag">早餐必备</span>
+                        <span class="food-tag">河南特色</span>
+                    </div>
+                    <p>奉仙寺村的胡辣汤采用传统配方，选用优质面粉制作面筋，配以牛肉或羊肉，加入胡椒、花椒、八角等多种香料熬制而成。汤汁浓郁，香辣可口，是村民早餐的首选。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>汤稠味浓，香辣开胃，配油条或水煎包食用更佳。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍜</div>
+                <div class="food-info">
+                    <h3>烩面</h3>
+                    <div>
+                        <span class="food-tag">主食</span>
+                        <span class="food-tag">营养丰富</span>
+                    </div>
+                    <p>河南烩面以其筋道的面条和浓郁的汤汁闻名。奉仙寺村的烩面采用手工拉制，面条宽厚有嚼劲，汤底用羊骨熬制，配以羊肉、鹌鹑蛋、豆腐丝、海带等配料。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>面条筋道，汤鲜味美，营养丰富，一碗下肚暖身又暖心。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🥟</div>
+                <div class="food-info">
+                    <h3>水煎包</h3>
+                    <div>
+                        <span class="food-tag">小吃</span>
+                        <span class="food-tag">外酥里嫩</span>
+                    </div>
+                    <p>水煎包是奉仙寺村的传统小吃，采用半发面制作，馅料多为猪肉白菜或韭菜鸡蛋。煎制时先煎后蒸，底部金黄酥脆，上部松软可口。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>底酥皮软，馅大汁多，配胡辣汤食用是绝配。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🥬</div>
+                <div class="food-info">
+                    <h3>蒸菜</h3>
+                    <div>
+                        <span class="food-tag">健康</span>
+                        <span class="food-tag">时令蔬菜</span>
+                    </div>
+                    <p>蒸菜是河南农村的传统做法，将时令蔬菜（如茼蒿、芹菜、红薯叶等）洗净后拌上面粉，上锅蒸熟，配以蒜泥、香油、醋等调料拌匀食用。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>清淡健康，保留蔬菜原味，是夏季消暑佳品。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍗</div>
+                <div class="food-info">
+                    <h3>农家土鸡</h3>
+                    <div>
+                        <span class="food-tag">硬菜</span>
+                        <span class="food-tag">滋补养生</span>
+                    </div>
+                    <p>奉仙寺村村民自家散养的土鸡，肉质紧实，味道鲜美。可炖汤可红烧，炖汤时加入枸杞、红枣等食材，滋补养生；红烧则色泽红亮，香气扑鼻。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>肉质鲜美，营养丰富，是招待贵客的必备菜品。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🫓</div>
+                <div class="food-info">
+                    <h3>烙馍</h3>
+                    <div>
+                        <span class="food-tag">主食</span>
+                        <span class="food-tag">传统手艺</span>
+                    </div>
+                    <p>烙馍是豫东地区的传统面食，用烫面制作，擀成薄饼后在鏊子上烙熟。烙馍可以卷菜吃，也可以泡汤吃，是村民日常主食之一。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>薄软筋道，麦香浓郁，配家常菜食用。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🥒</div>
+                <div class="food-info">
+                    <h3>腌菜</h3>
+                    <div>
+                        <span class="food-tag">小菜</span>
+                        <span class="food-tag">开胃下饭</span>
+                    </div>
+                    <p>奉仙寺村村民有腌制咸菜的传统，常见的有腌萝卜、腌黄瓜、腌豆角等。腌菜清脆爽口，是早餐配粥的佳品，也可作为炒菜配料。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>清脆爽口，开胃下饭，家家户户都有独门配方。</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍯</div>
+                <div class="food-info">
+                    <h3>芝麻糖</h3>
+                    <div>
+                        <span class="food-tag">甜点</span>
+                        <span class="food-tag">传统零食</span>
+                    </div>
+                    <p>芝麻糖是奉仙寺村的传统甜点，用麦芽糖和芝麻制作而成。色泽金黄，香甜酥脆，是过年过节必备的食品，也是走亲访友的礼品。</p>
+                    <p style="margin-top: 15px;"><strong>特点：</strong>香甜酥脆，芝麻香浓，老少皆宜。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title" style="margin-top: 30px;">
+            <h2>🍽️ 饮食文化</h2>
+            <p>奉仙寺村的饮食文化源远流长，体现了中原地区"民以食为天"的传统理念。村民注重食材的新鲜和营养搭配，讲究"春养肝、夏养心、秋养肺、冬养肾"的养生之道。</p>
+            <p style="margin-top: 15px;">每逢佳节或红白喜事，村民会准备丰盛的宴席，常见的有"八大碗"、"十二道菜"等传统宴席，体现了热情好客的民风。</p>
+        </div>
+
+        <footer>
+            <p>© 2026 奉仙寺村 美食文化</p>
+            <p>品味乡村美食，传承饮食文化</p>
+        </footer>
+    </div>
+</body>
+</html>

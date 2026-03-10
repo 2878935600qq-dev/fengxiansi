@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>节日民俗 - 奉仙寺村</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: white;
+            text-decoration: none;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 25px;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .timeline {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .festival {
+            display: flex;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .festival:last-child {
+            margin-bottom: 0;
+        }
+
+        .festival-date {
+            flex: 0 0 150px;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-right: 30px;
+            height: fit-content;
+        }
+
+        .festival-date .month {
+            font-size: 1.5em;
+            font-weight: bold;
+            display: block;
+        }
+
+        .festival-date .day {
+            font-size: 2.5em;
+            font-weight: bold;
+            display: block;
+            margin: 10px 0;
+        }
+
+        .festival-content {
+            flex: 1;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .festival-content h3 {
+            color: #d63384;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        .festival-icon {
+            font-size: 3em;
+            float: right;
+            margin-left: 20px;
+        }
+
+        .customs-list {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 15px;
+        }
+
+        .customs-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .customs-list li:before {
+            content: "🏮";
+            position: absolute;
+            left: 0;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        .highlight-box h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .festival {
+                flex-direction: column;
+            }
+            .festival-date {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎉 节日民俗 🎉</h1>
+            <p>传承千年文化，感受节日氛围</p>
+            <a href="index.html" class="back-link">← 返回首页</a>
+        </header>
+
+        <div class="timeline">
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">正月初一</span>
+                    <span class="month">春节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🧧</span>
+                    <h3>春节 - 辞旧迎新</h3>
+                    <p>春节是奉仙寺村最隆重的传统节日。腊月二十三开始，村民就开始准备年货，扫尘、贴春联、蒸馒头、炸丸子。除夕夜，全家团聚吃年夜饭，守岁到深夜。</p>
+                    <ul class="customs-list">
+                        <li>贴春联、福字、窗花</li>
+                        <li>放鞭炮、挂灯笼</li>
+                        <li>全家团聚吃年夜饭</li>
+                        <li>长辈给晚辈发压岁钱</li>
+                        <li>舞龙舞狮、踩高跷表演</li>
+                        <li>走亲访友拜年</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">正月十五</span>
+                    <span class="month">元宵节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🏮</span>
+                    <h3>元宵节 - 张灯结彩</h3>
+                    <p>元宵节是春节后的第一个重要节日。村里会举办花灯会，各家各户制作花灯，孩子们提着灯笼在村里游玩。晚上还有猜灯谜、吃元宵的习俗。</p>
+                    <ul class="customs-list">
+                        <li>赏花灯、猜灯谜</li>
+                        <li>吃元宵（汤圆）</li>
+                        <li>舞龙舞狮表演</li>
+                        <li>放烟花</li>
+                        <li>社火表演</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">四月初五</span>
+                    <span class="month">清明节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🌸</span>
+                    <h3>清明节 - 祭祖扫墓</h3>
+                    <p>清明节是祭祀祖先的重要节日。村民会前往祖先坟墓扫墓，清理杂草，添土修坟，摆放供品，烧纸钱，表达对先人的怀念之情。</p>
+                    <ul class="customs-list">
+                        <li>扫墓祭祖</li>
+                        <li>踏青郊游</li>
+                        <li>插柳戴柳</li>
+                        <li>吃清明粿</li>
+                        <li>放风筝</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">五月初五</span>
+                    <span class="month">端午节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🛶</span>
+                    <h3>端午节 - 驱邪避疫</h3>
+                    <p>端午节纪念屈原，也是驱邪避疫的节日。村民会包粽子、挂艾草、佩香囊，小孩手腕系五彩绳，祈求平安健康。</p>
+                    <ul class="customs-list">
+                        <li>包粽子、吃粽子</li>
+                        <li>门口挂艾草、菖蒲</li>
+                        <li>佩戴香囊</li>
+                        <li>系五彩绳</li>
+                        <li>喝雄黄酒</li>
+                        <li>赛龙舟（附近有水的地方）</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">七月初七</span>
+                    <span class="month">七夕节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">💕</span>
+                    <h3>七夕节 - 牛郎织女</h3>
+                    <p>七夕节是中国传统的情人节。年轻女子会在院子里摆上瓜果，对着星空祈求巧手和智慧，称为"乞巧"。</p>
+                    <ul class="customs-list">
+                        <li>乞巧祈福</li>
+                        <li>观星赏月</li>
+                        <li>穿针引线比赛</li>
+                        <li>吃巧果</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">八月十五</span>
+                    <span class="month">中秋节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🥮</span>
+                    <h3>中秋节 - 团圆赏月</h3>
+                    <p>中秋节是团圆的节日。村民会准备月饼、瓜果等供品，晚上全家团聚赏月，吃月饼，讲述嫦娥奔月的故事。</p>
+                    <ul class="customs-list">
+                        <li>赏月、祭月</li>
+                        <li>吃月饼</li>
+                        <li>全家团圆聚餐</li>
+                        <li>赠送月饼礼品</li>
+                        <li>猜灯谜</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">九月初九</span>
+                    <span class="month">重阳节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🍂</span>
+                    <h3>重阳节 - 敬老登高</h3>
+                    <p>重阳节是敬老的节日。村民会登高望远，赏菊花，喝菊花酒，吃重阳糕，表达对老人的尊敬和祝福。</p>
+                    <ul class="customs-list">
+                        <li>登高望远</li>
+                        <li>赏菊花</li>
+                        <li>吃重阳糕</li>
+                        <li>喝菊花酒</li>
+                        <li>慰问老人</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival">
+                <div class="festival-date">
+                    <span class="month">农历</span>
+                    <span class="day">腊月初八</span>
+                    <span class="month">腊八节</span>
+                </div>
+                <div class="festival-content">
+                    <span class="festival-icon">🥣</span>
+                    <h3>腊八节 - 喝腊八粥</h3>
+                    <p>腊八节是春节的前奏。村民会用多种谷物、豆类、干果熬制腊八粥，寓意丰收和吉祥。喝了腊八粥，就开始准备过年了。</p>
+                    <ul class="customs-list">
+                        <li>熬制腊八粥</li>
+                        <li>腌制腊八蒜</li>
+                        <li>祭祀祖先</li>
+                        <li>馈赠亲友</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <h3>🎭 庙会文化</h3>
+            <p>奉仙寺村每年农历三月十五举行传统庙会，纪念奉仙寺创始人李奉仙道长的诞辰。庙会期间，方圆百里的村民都会前来参加，场面热闹非凡。</p>
+            <p style="margin-top: 15px;"><strong>庙会活动包括：</strong>戏曲表演、民间艺术展示、特色美食品尝、农产品交易、手工艺品展销等。庙会是村民交流感情、传承文化的重要平台。</p>
+        </div>
+
+        <footer style="background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%); color: white; text-align: center; padding: 30px; border-radius: 20px; margin-top: 30px;">
+            <p>© 2026 奉仙寺村 民俗传承</p>
+            <p>传承传统文化，弘扬民族精神</p>
+        </footer>
+    </div>
+</body>
+</html>
